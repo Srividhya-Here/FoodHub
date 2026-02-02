@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FoodHub - Smart Food Ordering</title>
+  <link rel="stylesheet" href="final.css" />
+</head>
+<body>
+<header>
+  <div class="header">
+    <div class="logo">🍽️ FoodHub</div>
+    <div class="search">
+      <input type="text" id="search" placeholder="Search food..." />
+    </div>
+    <button class="cart-btn" id="openCart">
+      Cart
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+<section class="categories" id="categories"></section>
+<section class="menu" id="menu"></section>
+<div class="overlay" id="overlay"></div>
+<aside class="cart" id="cart">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button id="closeCart">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <strong>Total: ₹<span id="total">0</span></strong>
+    <button class="checkout" id="checkout">Checkout</button>
+  </div>
+</aside>
+<script src="final.js"></script>
+</body>
+</html>
